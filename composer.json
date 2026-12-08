@@ -1,0 +1,13 @@
+{
+  "name": "bench/passage-desk",
+  "description": "PHP answers that quote a passage or stay quiet.",
+  "type": "project",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "Bench\\Passage\\": "src/"
+    }
+  }
+}
