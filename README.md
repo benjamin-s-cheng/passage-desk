@@ -9,3 +9,7 @@ php tests/answer_test.php
 ```
 
 The second command should refuse. There is no football note in this folder.
+
+## Framework modules
+
+Laravel controllers, services, and policies live in `app/`. Routes are in `routes/api.php`. The policy classes are plain PHP, so they can be read without booting Laravel. The controllers use Laravel's request and JSON response.

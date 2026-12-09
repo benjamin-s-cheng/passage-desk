@@ -3,11 +3,13 @@
   "description": "PHP answers that quote a passage or stay quiet.",
   "type": "project",
   "require": {
-    "php": ">=8.2"
+    "php": ">=8.2",
+    "laravel/framework": "^11.31"
   },
   "autoload": {
     "psr-4": {
-      "Bench\\Passage\\": "src/"
+      "Bench\\Passage\\": "src/",
+      "App\\": "app/"
     }
   }
 }
